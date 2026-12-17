@@ -1,0 +1,9 @@
+OtaKey.h
+LocalConfig.h
+build/
+*.bin
+*.elf
+*.bak
+.env
+*.log
+__pycache__/

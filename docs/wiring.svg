@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="620" viewBox="0 0 940 620">
+<rect width="940" height="620" rx="20" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#172033">
+<text x="40" y="48" font-size="28" font-weight="bold">LilaBot wiring | ESP32-C3 Super Mini</text>
+<text x="40" y="78" font-size="15" fill="#475569">GC9A01 SPI TFT + mechanical tilt switch · logical pin diagram</text>
+<rect x="40" y="110" width="270" height="400" rx="16" fill="#e0f2fe" stroke="#0369a1" stroke-width="2"/>
+<rect x="630" y="110" width="270" height="350" rx="16" fill="#fff" stroke="#5b21b6" stroke-width="2"/>
+<text x="60" y="143" font-size="19" font-weight="bold">ESP32-C3 Super Mini</text>
+<text x="650" y="143" font-size="19" font-weight="bold">GC9A01 240 × 240</text>
+<text x="290" y="185" text-anchor="end" font-size="17">3V3</text>
+<path d="M310 180 H630" stroke="#dc2626" stroke-width="3" fill="none"/>
+<circle cx="310" cy="180" r="5" fill="#dc2626"/><circle cx="630" cy="180" r="5" fill="#dc2626"/>
+<text x="650" y="185" font-size="17">VCC</text>
+<text x="290" y="224" text-anchor="end" font-size="17">GND</text>
+<path d="M310 219 H630" stroke="#475569" stroke-width="3" fill="none"/>
+<circle cx="310" cy="219" r="5" fill="#475569"/><circle cx="630" cy="219" r="5" fill="#475569"/>
+<text x="650" y="224" font-size="17">GND</text>
+<text x="290" y="263" text-anchor="end" font-size="17">GPIO4</text>
+<path d="M310 258 H630" stroke="#2563eb" stroke-width="3" fill="none"/>
+<circle cx="310" cy="258" r="5" fill="#2563eb"/><circle cx="630" cy="258" r="5" fill="#2563eb"/>
+<text x="650" y="263" font-size="17">SCL / SCK</text>
+<text x="290" y="302" text-anchor="end" font-size="17">GPIO6</text>
+<path d="M310 297 H630" stroke="#0f766e" stroke-width="3" fill="none"/>
+<circle cx="310" cy="297" r="5" fill="#0f766e"/><circle cx="630" cy="297" r="5" fill="#0f766e"/>
+<text x="650" y="302" font-size="17">SDA / MOSI</text>
+<text x="290" y="341" text-anchor="end" font-size="17">GPIO7</text>
+<path d="M310 336 H630" stroke="#9333ea" stroke-width="3" fill="none"/>
+<circle cx="310" cy="336" r="5" fill="#9333ea"/><circle cx="630" cy="336" r="5" fill="#9333ea"/>
+<text x="650" y="341" font-size="17">CS</text>
+<text x="290" y="380" text-anchor="end" font-size="17">GPIO0</text>
+<path d="M310 375 H630" stroke="#d97706" stroke-width="3" fill="none"/>
+<circle cx="310" cy="375" r="5" fill="#d97706"/><circle cx="630" cy="375" r="5" fill="#d97706"/>
+<text x="650" y="380" font-size="17">DC</text>
+<text x="290" y="419" text-anchor="end" font-size="17">GPIO1</text>
+<path d="M310 414 H630" stroke="#be185d" stroke-width="3" fill="none"/>
+<circle cx="310" cy="414" r="5" fill="#be185d"/><circle cx="630" cy="414" r="5" fill="#be185d"/>
+<text x="650" y="419" font-size="17">RST</text>
+<text x="290" y="465" text-anchor="end" font-size="17">GPIO5</text>
+<path d="M310 460 H420 V505 H470" fill="none" stroke="#0f766e" stroke-width="3"/>
+<circle cx="310" cy="460" r="5" fill="#0f766e"/>
+<circle cx="470" cy="505" r="5" fill="#172033"/><path d="M470 505 L515 483" stroke="#172033" stroke-width="3"/><circle cx="530" cy="505" r="5" fill="#172033"/>
+<path d="M530 505 H560 V219" fill="none" stroke="#475569" stroke-width="3"/>
+<circle cx="560" cy="219" r="5" fill="#475569"/>
+<text x="445" y="542" font-size="16">Tilt / vibration switch</text>
+<text x="445" y="565" font-size="14" fill="#475569">Internal pull-up at GPIO5</text>
+<text x="40" y="586" font-size="15" fill="#475569">USB-C powers ESP32. 3.3 V logic. MISO unused. Connect by GPIO label, not header position.</text>
+</g></svg>
