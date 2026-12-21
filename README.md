@@ -10,6 +10,20 @@ Firmware: **2.4.9-community**.
 - Clock, regional weather, animated LilaBot face and tilt-switch navigation.
 - Local HTTP dashboard, configurable printer name/IP/ports, Wi-Fi provisioning and optional OTA.
 
+## MokiTor V4 enclosure
+
+**MokiTor — Your 3D Printing Monitor** · *Works with LilaBot software.*
+
+![MokiTor V4 CAD-based visualization](docs/mokitor/images/mokitor-v4-front.png)
+
+MokiTor is the 60 mm, two-piece magnetic enclosure for LilaBot. The white bezel and green/white shell are separate printable parts. The rear opening accepts the ESP32-C3's onboard USB-C connector.
+
+- [Assembly guide and hardware checklist](docs/mokitor/ASSEMBLY.md)
+- [V4 printable STL files](hardware/mokitor/v4/)
+- [Product and CAD illustrations](docs/mokitor/images/)
+
+**Prototype:** physical fitting and firmware validation are pending. The product image is a CAD-derived visualization with an illustrative LilaBot display, not a photo. Affiliate shopping links will be added after program approval.
+
 ## Hardware
 
 | Component | Quantity |
