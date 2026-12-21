@@ -16,14 +16,16 @@ Firmware: **2.4.9-community**.
 
 ![MokiTor V4 CAD-based visualization](docs/mokitor/images/mokitor-v4-front.png)
 
-MokiTor is the 60 mm, two-piece magnetic enclosure for LilaBot. The white bezel and green/white shell are separate printable parts. The rear opening accepts the ESP32-C3's onboard USB-C connector.
+MokiTor is the 60 mm, two-piece magnetic enclosure for LilaBot. The white bezel and green/white shell are separate printable parts. The rear opening accepts the ESP32-C3's onboard USB-C connector. The revised V4 lower shell uses a single bottom-mounted support tongue instead of side guide rails: center the board on the tongue, align USB-C, and secure it with suitable nonconductive adhesive.
 
 - [Assembly guide and hardware checklist](docs/mokitor/ASSEMBLY.md)
-- [V4 printable STL files](hardware/mokitor/v4/)
+- [V4 printable STL files](hardware/mokitor/v4/) (three individual parts and combined STL)
+- [Three-plate 3MF project](hardware/mokitor/v4/MokiTorv4.3mf)
+- Editable CAD: [Fusion 360 (.f3d)](hardware/mokitor/v4/MokiTorv4.f3d) | [STEP (.step)](hardware/mokitor/v4/MokiTorv4.step)
 - [Product and CAD illustrations](docs/mokitor/images/)
 - [Commercial license (selling printed or assembled MokiTor units)](COMMERCIAL-LICENSING.md)
 
-**Prototype:** physical fitting and firmware validation are pending. The product image is a CAD-derived visualization with an illustrative LilaBot display, not a photo. Affiliate shopping links will be added after program approval.
+**Prototype:** the earlier V4 enclosure has been printed and shown operating. This updated mounting tongue revision has not yet been physically fit-tested. The product image is a CAD-derived visualization with an illustrative LilaBot display, not a photo. Affiliate shopping links will be added after program approval.
 
 ## Hardware
 

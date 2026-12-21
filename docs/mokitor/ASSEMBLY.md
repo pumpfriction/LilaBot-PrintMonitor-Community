@@ -4,7 +4,7 @@
 
 ![MokiTor V4 assembled — CAD-based product visualization with illustrative LilaBot display](images/mokitor-v4-front.png)
 
-> **Prototype assembly guide.** V4 CAD and STL geometry have been checked; physical assembly, connector clearance, magnet retention and the Community firmware on this device are still pending validation. Product renders illustrate the CAD and software appearance, not a photographed finished unit.
+> **V4 revised — 2026-12-22.** The earlier enclosure has been printed with a working screen and rear USB-C connection. The updated bottom-mounted ESP32 support tongue has not yet been physically fit-tested. CAD renders illustrate the geometry and software appearance, not a photographed finished unit.
 
 ## 1. Parts and tools
 
@@ -26,16 +26,18 @@ Tools: soldering iron, solder, wire cutters/strippers, tweezers, caliper, small 
 
 ## 2. Print and inspect the shell
 
+Download the individual STL files above or the [three-plate 3MF slicer project](../../hardware/mokitor/v4/MokiTorv4.3mf). The [combined STL](../../hardware/mokitor/v4/MokiTorv4.stl) uses assembled coordinates; split into individual parts before slicing. Editable CAD is also available as [Fusion 360 F3D](../../hardware/mokitor/v4/MokiTorv4.f3d) and [STEP](../../hardware/mokitor/v4/MokiTorv4.step). Check the 3MF printer and filament profile before printing.
+
 ![Three printed enclosure components, shown separated](images/mokitor-v4-exploded.png)
 
 - Overall enclosure: 60 × 60 × 60 mm, nominal 3 mm wall thickness.
 - Bezel: Ø42 mm outer diameter, Ø33.5 mm screen opening.
 - Magnet sockets: Ø6.2 × 3.15 mm; four per half.
 - Rear USB-C opening: 10.2 × 4.2 mm; outer plug recess: 13 × 7 mm.
-- Internal ESP32 guide spacing: nominal 18.6 mm. Verify the exact dimensions of your particular board.
+- ESP32-C3 mounting: one support tongue extending from the lower shell replaces the two side guide rails. Center the PCB on this tongue and secure it with suitable nonconductive adhesive after dry-fitting USB-C. Verify the actual board variant and connector clearance.
 - GC9A01 header relief: nominal 40 × 8.5 × 23 mm.
 
-Suggested starting settings (not validated by an actual print yet):
+Suggested starting settings (verify for the revised tongue geometry and your printer):
 
 - Material: PLA / PLA+
 - Nozzle: 0.4 mm
@@ -44,11 +46,11 @@ Suggested starting settings (not validated by an actual print yet):
 - Infill: 15%
 Supports: inspect the preview; use only where required by the shell features.
 
-Orient the upper and lower shells with their equator mating face on the build plate as a starting point. Inspect the slicer preview especially around the internal guides and display cutout. Place the bezel on its flat flange. Remove supports, loose strings and elephant-foot material carefully. Dry-fit the bare shells before installing electronics. Check that the seam closes without force and that the bezel seats evenly.
+Orient the upper and lower shells with their equator mating face on the build plate as a starting point. Inspect the slicer preview especially around the internal support tongue and display cutout. Place the bezel on its flat flange. Remove supports, loose strings and elephant-foot material carefully. Dry-fit the bare shells before installing electronics. Check that the seam closes without force and that the bezel seats evenly.
 
 ## 3. Install the magnets
 
-![Actual V4 lower shell CAD showing the magnet sockets](images/MokiTor_v4_lower_magnets.png)
+![Revised V4 lower shell CAD showing the magnet sockets and single support tongue](images/MokiTor_v4_lower_magnets.png)
 
 ![Actual V4 upper shell CAD showing the matching sockets](images/MokiTor_v4_upper_magnets.png)
 
@@ -93,10 +95,13 @@ Optional mechanical tilt switch: connect one terminal to GPIO5 and the other to 
 
 ![CAD-derived view of centered rear USB-C access](images/mokitor-v4-rear.png)
 
-1. Position the ESP32-C3 in the internal guide rails of the lower shell. The USB-C connector faces the rear opening.
-2. Check that the board slides in without bending and that the actual connector meets the centered opening. Temporarily insert the USB cable to confirm the plug seats fully and the board does not move.
-3. Route the TFT and optional tilt-switch wires through the lower relief. Keep them clear of the four magnet bosses, shell seam, connector and sharp bends.
-4. If the board is loose, do not power the assembly until it is safely retained and insulated. Final retention and required tolerances will be confirmed by the physical fit test.
+![Revised lower shell — centered ESP32-C3 mounting tongue](images/mokitor-v4-board-support.png)
+
+1. Place the ESP32-C3 Super Mini on the single support tongue rising from the lower shell, with its onboard USB-C connector facing the rear opening.
+2. Center the board left-to-right on the tongue. Dry-fit the upper half and gently insert the unplugged USB-C cable to confirm connector and plug-body alignment. Check that underside solder joints and components do not contact the support or get stressed.
+3. Disconnect the cable. Use a small amount of nonconductive adhesive suitable for the printed material and PCB, or thin nonconductive double-sided mounting tape, on the tongue contact area. Keep adhesive away from the USB port, solder pads, antenna, components, and moving seams. Do not use conductive adhesive. Add suitable insulation if needed without obstructing alignment.
+4. Allow the adhesive to cure fully per its instructions. Confirm the board cannot slide, rock or shift when inserting or removing USB-C. Do not power a loose or insufficiently insulated board.
+5. Route TFT and optional tilt-switch wires through the lower relief, clear of the magnet bosses, shell seam, connector and sharp bends. The revised mount still needs physical fit and retention verification.
 
 ## 7. Close and test
 
@@ -112,7 +117,7 @@ Optional mechanical tilt switch: connect one terminal to GPIO5 and the other to 
 - [ ] Eight magnets fit and remain seated; all four pairs attract.
 - [ ] GC9A01 display seats without pressure on the glass or PCB.
 - [ ] Lower header and all soldered wires clear the shell and seam.
-- [ ] ESP32-C3 PCB fits securely in its guide rails.
+- [ ] ESP32-C3 PCB is centered and securely adhered to the single support tongue; underside joints are insulated and USB-C remains aligned.
 - [ ] USB-C cable mates completely and can be unplugged without shifting the board.
 - [ ] Bezel stays centered and retains the display without excessive force.
 - [ ] Community firmware boots and displays printer information on actual hardware.

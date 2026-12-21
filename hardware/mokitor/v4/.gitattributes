@@ -1,0 +1,5 @@
+# Preserve CAD exports byte-for-byte.
+*.step -text -diff
+*.f3d binary
+*.3mf binary
+*.stl binary
