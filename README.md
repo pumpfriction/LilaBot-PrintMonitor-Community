@@ -1,6 +1,6 @@
 # LilaBot Print Monitor — Community Edition
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![LilaBot software: MIT](https://img.shields.io/badge/LilaBot-MIT-yellow.svg)](LICENSES/MIT.txt) [![MokiTor design: CC BY-NC-SA 4.0](https://img.shields.io/badge/MokiTor-CC_BY--NC--SA_4.0-green.svg)](hardware/mokitor/LICENSE.md)
 
 A compact, standalone Wi-Fi print monitor for the Creality Hi Combo, built with an **ESP32-C3 Super Mini** and a 1.28-inch GC9A01 round 240 x 240 SPI TFT.
 
@@ -21,6 +21,7 @@ MokiTor is the 60 mm, two-piece magnetic enclosure for LilaBot. The white bezel 
 - [Assembly guide and hardware checklist](docs/mokitor/ASSEMBLY.md)
 - [V4 printable STL files](hardware/mokitor/v4/)
 - [Product and CAD illustrations](docs/mokitor/images/)
+- [Commercial license (selling printed or assembled MokiTor units)](COMMERCIAL-LICENSING.md)
 
 **Prototype:** physical fitting and firmware validation are pending. The product image is a CAD-derived visualization with an illustrative LilaBot display, not a photo. Affiliate shopping links will be added after program approval.
 
@@ -66,4 +67,4 @@ Use trusted local networks only. Do not expose the device's HTTP interfaces to t
 
 ## License
 
-Original project source is licensed under the [MIT License](LICENSE). Third-party dependencies retain their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md).
+**LilaBot Community software:** [MIT](LICENSES/MIT.txt). **MokiTor original enclosure design, assembly guide and product illustrations:** [CC BY-NC-SA 4.0](hardware/mokitor/LICENSE.md) for noncommercial use. Selling products based on the protected MokiTor design requires a [separate paid commercial license](COMMERCIAL-LICENSING.md). See the [repository license scope](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md).

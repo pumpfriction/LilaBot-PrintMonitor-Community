@@ -12,4 +12,4 @@ This repository contains original project source; dependencies are installed ind
 
 Moonraker and Fluidd are independent projects, accessed by network rather than redistributed here. The weather data is provided by Open-Meteo; consult its attribution and usage terms: https://open-meteo.com/en/terms.
 
-Third-party software, names and marks are not relicensed under this repository's MIT license. No third-party logo is included. Creality and associated product names are used only to identify compatibility.
+Third-party software, names and marks are not relicensed under this repository's software or enclosure licenses. No third-party logo is included. Creality and associated product names are used only to identify compatibility.

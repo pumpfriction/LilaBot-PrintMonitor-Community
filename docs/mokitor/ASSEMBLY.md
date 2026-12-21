@@ -120,3 +120,5 @@ Optional mechanical tilt switch: connect one terminal to GPIO5 and the other to 
 - [ ] Repeated opening and closing does not damage wiring or loosen retention.
 
 For firmware configuration, see [LilaBot Community Edition](../../README.md). MokiTor is an independent maker project and is not an official Creality product.
+
+MokiTor enclosure and assembly materials: [CC BY-NC-SA 4.0](LICENSE.md). To sell printed or assembled MokiTor units made from the licensed design, [request a paid commercial license](../../COMMERCIAL-LICENSING.md). LilaBot software remains MIT licensed.

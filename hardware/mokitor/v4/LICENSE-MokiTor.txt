@@ -1,0 +1,9 @@
+MOKITOR V4 - LICENSE
+Copyright (c) 2026 Ender Firatoglu / Creactivity3D.
+
+The original MokiTor enclosure design and model files are licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+Personal and noncommercial printing, sharing and remixing are allowed under the license terms. Commercial use of the protected design, including selling printed enclosures or assembled MokiTor units, requires a separate paid written commercial license. For licensing inquiries, contact Creactivity3D via the creator profile or the LilaBot Community GitHub commercial licensing page:
+https://github.com/pumpfriction/LilaBot-PrintMonitor-Community/blob/main/COMMERCIAL-LICENSING.md
+
+LilaBot firmware remains MIT licensed; third-party rights are unaffected.
