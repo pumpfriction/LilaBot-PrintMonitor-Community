@@ -8,6 +8,8 @@
 
 ## 1. Parts and tools
 
+See the [complete BOM and shopping links](BOM.md) for the current component checklist, filament and supplies.
+
 | Part | Quantity | Specification |
 |---|---:|---|
 | Upper enclosure | 1 | [White upper STL](../../hardware/mokitor/v4/MokiTor_v4_upper_white.stl) |
